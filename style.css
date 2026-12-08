@@ -1,0 +1,457 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: #FFFFFF;
+    color: #141414;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* --- Desktop Navigation --- */
+.mini-nav {
+    background-color: #F1F1F1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 40px;
+    font-size: 13px;
+}
+
+.mini-nav ul,
+.main-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 24px;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+.main-nav {
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 40px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.desktop-logo {
+    height: 40px;
+}
+
+.main-nav .Int-banking {
+    background-color: #EE7E01;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 20px;
+    font-weight: 600;
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* --- Mobile Navigation (Hidden on Desktop) --- */
+.nav2 {
+    display: none;
+    padding: 8px 20px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #F1F1F1;
+    font-size: 14px;
+}
+
+.bi-grid {
+    font-size: 20px;
+}
+
+.nav3 {
+    display: none;
+    width: 100%;
+    padding: 10px 20px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #FFFFFF;
+}
+
+.nav3 img {
+    height: 36px;
+}
+
+.icon-cnt {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.nav3 .Int-banking1 {
+    border: 2px solid #EE7E01;
+    padding: 5px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #EE7E01;
+    border-radius: 4px;
+    white-space: nowrap;
+}
+
+.menu-toggle {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* --- Hero Carousel --- */
+.home-img img {
+    width: 100%;
+    object-fit: cover;
+}
+
+.carousel-controls-bar {
+    padding: 10px 40px;
+    background-color: #141414;
+}
+
+.btn-icon {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 4px;
+    padding: 4px 8px;
+}
+
+/* --- 4 Quick-Action Cards --- */
+.card-cont {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2px;
+    background-color: #E5E5E5;
+}
+
+.cards {
+    background-color: #A4C519;
+    padding: 28px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: background-color 0.2s ease;
+}
+
+.cards img {
+    width: 36px;
+    height: 36px;
+}
+
+.cards p {
+    font-weight: 800;
+    font-size: 18px;
+    margin: 0;
+}
+
+.cards span {
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* --- Payday Loan Calculator Section --- */
+.payday {
+    background-color: #141414;
+    padding: 70px 8%;
+}
+
+.payday h2 {
+    color: #FFFFFF;
+    font-size: clamp(28px, 4vw, 40px);
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.payday-subtitle {
+    color: rgba(255, 255, 255, 0.65);
+    margin-bottom: 48px;
+    font-size: 16px;
+}
+
+.payday-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+}
+
+/* Left Black Card */
+.payday .card {
+    background-color: #1E1E1E;
+    border: none;
+    border-radius: 20px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+.step-label {
+    color: #FFFFFF;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.card input {
+    background-color: transparent;
+    color: #FFFFFF;
+    border: 2px solid #373737;
+    border-radius: 10px;
+    margin: 20px 0 12px;
+    padding: 16px 20px;
+    font-size: clamp(22px, 3vw, 30px);
+    font-weight: 700;
+    height: 70px;
+    width: 100%;
+}
+
+.card input:focus {
+    outline: none;
+    border-color: #EF7F22;
+}
+
+.card h5 {
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+}
+
+.card button {
+    background-color: #EF7F22;
+    color: #FFFFFF;
+    font-weight: 600;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    height: 52px;
+    margin-top: 48px;
+    cursor: pointer;
+}
+
+.card ul {
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    color: #FFFFFF;
+    padding-left: 0;
+    margin-top: 28px;
+    margin-bottom: 0;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.card ul li {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+}
+
+/* Right Orange Card */
+.payday .card.orange-bg {
+    background: linear-gradient(135deg, #EC7C22 0%, #C85E12 100%);
+    color: #FFFFFF;
+    justify-content: space-between;
+}
+
+.eligible-body {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    margin: 28px 0;
+}
+
+.eligible-info {
+    max-width: 260px;
+}
+
+.loan-amount {
+    font-size: clamp(32px, 4vw, 44px);
+    font-weight: 800;
+    margin-bottom: 12px;
+    color: #FFFFFF;
+}
+
+.eligible-info p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.9);
+    margin: 0;
+}
+
+/* Circular 50% Indicator */
+.percent-ring {
+    width: 155px;
+    height: 155px;
+    border-radius: 50%;
+    background: conic-gradient(#FFFFFF 0% 50%, rgba(255, 255, 255, 0.25) 50% 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.percent-inner {
+    width: 127px;
+    height: 127px;
+    border-radius: 50%;
+    background-color: #D76918;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.percent-inner strong {
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.percent-inner span {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* Dark Pill CTA Button */
+.instant-loan-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color: #141414;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 15px 28px;
+    border-radius: 10px;
+    width: fit-content;
+    transition: background-color 0.2s ease;
+}
+
+.instant-loan-btn:hover {
+    background-color: #292929;
+    color: #FFFFFF;
+}
+
+/* Bottom Terms Link */
+.terms-note {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 13px;
+    margin-top: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+/* --- Responsive Breakpoints --- */
+@media (max-width: 1100px) {
+    .mini-nav,
+    .main-nav {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .main-nav ul {
+        gap: 14px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 990px) {
+    .mini-nav,
+    .main-nav {
+        display: none;
+    }
+
+    .nav2,
+    .nav3 {
+        display: flex;
+    }
+
+    .payday-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .card-cont {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .payday {
+        padding: 48px 20px;
+    }
+
+    .payday .card {
+        padding: 28px 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .eligible-body {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+    }
+
+    .percent-ring {
+        width: 130px;
+        height: 130px;
+    }
+
+    .percent-inner {
+        width: 106px;
+        height: 106px;
+    }
+
+    .instant-loan-btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav3 .Int-banking1 {
+        padding: 4px 8px;
+        font-size: 12px;
+    }
+
+    .icon-cnt {
+        gap: 8px;
+    }
+
+    .cards {
+        padding: 20px 16px;
+    }
+
+    .cards p {
+        font-size: 16px;
+    }
+
+    .cards span {
+        font-size: 13px;
+    }
+}
+@media (max-width: 375px) {
+    .nav3 img{
+        width: 70px;
+    }
+}
